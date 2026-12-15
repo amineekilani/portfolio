@@ -236,6 +236,10 @@
             "category": "Database"
         },
         {
+            "title": "NestJS",
+            "category": "Development"
+        },
+        {
             "title": "Node.js",
             "category": "Programming"
         },
@@ -577,7 +581,7 @@
             "name": "Azure AI Fundamentals",
             "issuer": "Microsoft",
             "date": "03/2024",
-            "url": "https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&id=414&cvid=cyD3sShs3kM9s81dwd4RnA=="
+            "url": "https://www.certiport.com/portal/Pages/PrintTranscriptInfo.aspx?action=Cert&id=455&cvid=0Fl9711+1MyrFS4WIboLgw=="
         }
     ]
 }
