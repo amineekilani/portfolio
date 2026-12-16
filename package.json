@@ -31,6 +31,7 @@
     "vite": "^6.4.6"
   },
   "overrides": {
-    "minimatch": "11.0.10"
+    "minimatch": "11.0.10",
+    "semver": "6.3.2"
   }
 }
